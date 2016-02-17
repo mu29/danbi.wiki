@@ -8,3 +8,8 @@ _**플러그인 설정** 주석 아래에 추가해주세요._
 
 ### 3. 내용 불러오는법
 `Setting.load().getProperty("key")`
+
+### 4. 예제
+[server.properties](https://github.com/h4wldev/danbi/blob/master/Server/setting.properties)
+
+[plugin file(java)](https://github.com/h4wldev/danbi/blob/master/Server/src/plugin/profanityFilter.java)
